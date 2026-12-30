@@ -5,7 +5,7 @@
 **How to run my image:**
 
 ```bash
-docker pull ghcr.io/kabutoyoshi/cdc-lab2:fe70708d6d4cb0d8d4ea507de6bfb57e208beff0
+docker pull ghcr.io/kabutoyoshi/cdc-lab2:1312519d8e61148b034dfac46c3e18694ca24ee5
 ```
 
 **One design decision and why:**
@@ -20,4 +20,4 @@ I had problems with message ordering during distributed snapshots.
 
 A snapshot marker must not overtake a transfer message sent through the same channel. I tested the implementation using the Part 6 snapshot tests and used a per-peer queue to preserve message order.
 
-**Commit:** https://github.com/KabutoYoshi/cdc-lab2/commit/fe70708d6d4cb0d8d4ea507de6bfb57e208beff0
+**Commit:** https://github.com/KabutoYoshi/cdc-lab2/commit/1312519d8e61148b034dfac46c3e18694ca24ee5
